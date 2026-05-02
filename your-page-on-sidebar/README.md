@@ -34,6 +34,38 @@ Firefox extension para abrir páginas na sidebar com foco em usabilidade e confi
 - `src/_locales/en/messages.json`
 - `src/_locales/pt_BR/messages.json`
 
+## Como testar no Firefox (modo desenvolvedor)
+
+1. Abra `about:debugging#/runtime/this-firefox` no Firefox.
+2. Clique em **Load Temporary Add-on**.
+3. Selecione o arquivo `your-page-on-sidebar/manifest.json`.
+4. Abra a sidebar e escolha a extensão **Your Page on Sidebar**.
+5. Valide:
+   - abertura de URL manual,
+   - favoritos,
+   - histórico,
+   - configurações e import/export.
+
+## Como gerar arquivo final para distribuição
+
+> Observação: para a AMO, normalmente o pacote final é um `.zip`/`.xpi` contendo `manifest.json` na raiz.
+
+No diretório raiz do repositório, execute:
+
+```bash
+cd your-page-on-sidebar
+zip -r ../your-page-on-sidebar.xpi . -x "*.git*" -x "__MACOSX/*"
+```
+
+O arquivo gerado será:
+
+- `your-page-on-sidebar.xpi`
+
+Depois, você pode:
+
+1. Abrir `about:debugging#/runtime/this-firefox` e usar **Load Temporary Add-on** com esse arquivo.
+2. Ou enviar para publicação na AMO, conforme as regras da Mozilla.
+
 ## Próximos passos recomendados
 
 - Melhorar edição inline de favoritos.

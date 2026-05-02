@@ -20,17 +20,18 @@ tmp/
 *.log
 
 # Binary assets are not allowed in this repository
-*.png
-*.jpg
-*.jpeg
-*.gif
-*.webp
-*.ico
+#*.png
+#*.jpg
+#*.jpeg
+#*.gif
+#*.webp
+#*.ico
 *.pdf
 *.zip
 *.tar
 *.gz
 *.db
+
 *no*commit*
 *No*Commit*
 *NO*COMMIT*
