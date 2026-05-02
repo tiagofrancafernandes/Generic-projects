@@ -1,0 +1,66 @@
+body {
+    margin: 0;
+    padding: 8px;
+    font-family: Inter, Arial, sans-serif;
+    background: #20232a;
+    color: #f7f7fb;
+}
+
+.toolbar {
+    display: grid;
+    grid-template-columns: 40px 1fr 60px;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+
+.panel {
+    background: #262a33;
+    border: 1px solid #3a3f4b;
+    border-radius: 8px;
+    padding: 8px;
+    margin-bottom: 8px;
+}
+
+#favorites-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.favorite-folder {
+    width: 100%;
+}
+
+.favorite-folder-title {
+    margin: 6px 0;
+    color: #92a0ff;
+}
+
+.favorite-button {
+    margin: 2px;
+    background: #31384a;
+    color: #ffffff;
+    border: 1px solid #4c5a82;
+    border-radius: 4px;
+    padding: 4px 8px;
+}
+
+#history-search {
+    width: 100%;
+    margin-bottom: 6px;
+}
+
+#history-list {
+    margin: 0;
+    padding-left: 18px;
+    max-height: 160px;
+    overflow: auto;
+}
+
+#content-frame {
+    width: 100%;
+    height: calc(100vh - 370px);
+    border: 1px solid #3a3f4b;
+    border-radius: 8px;
+    background: #101216;
+}

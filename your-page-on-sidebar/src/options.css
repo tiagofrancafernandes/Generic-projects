@@ -1,0 +1,30 @@
+body {
+    font-family: Inter, Arial, sans-serif;
+    margin: 16px;
+    background: #f7f8fd;
+}
+
+section {
+    margin-bottom: 24px;
+    background: #ffffff;
+    border: 1px solid #d4d8ec;
+    border-radius: 8px;
+    padding: 12px;
+}
+
+input[type="text"],
+input[type="number"],
+select {
+    display: block;
+    margin: 8px 0;
+    width: 420px;
+    max-width: 100%;
+}
+
+ul {
+    padding-left: 18px;
+}
+
+.list-button {
+    margin-left: 8px;
+}

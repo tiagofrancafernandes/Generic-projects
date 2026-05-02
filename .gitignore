@@ -1,0 +1,33 @@
+# OS/editor
+.DS_Store
+Thumbs.db
+*.swp
+
+# Python
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+dist/
+build/
+coverage/
+
+# Generic caches/artifacts
+.cache/
+.tmp/
+tmp/
+*.log
+
+# Binary assets are not allowed in this repository
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.ico
+*.pdf
+*.zip
+*.tar
+*.gz
+*.db

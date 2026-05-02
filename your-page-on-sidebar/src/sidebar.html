@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Page on Sidebar</title>
+    <link rel="stylesheet" href="sidebar.css">
+</head>
+<body>
+    <header class="toolbar">
+        <button id="home-button" type="button">⌂</button>
+        <input id="url-input" type="text" placeholder="https://example.com">
+        <button id="go-button" type="button">Go</button>
+    </header>
+
+    <section class="panel favorites-panel">
+        <h2 id="favorites-title">Favorites</h2>
+        <div id="favorites-container"></div>
+    </section>
+
+    <section class="panel history-panel">
+        <h2 id="history-title">History</h2>
+        <input id="history-search" type="text" placeholder="Search history">
+        <ul id="history-list"></ul>
+    </section>
+
+    <iframe id="content-frame" title="Sidebar page"></iframe>
+
+    <script src="sidebar.js"></script>
+</body>
+</html>

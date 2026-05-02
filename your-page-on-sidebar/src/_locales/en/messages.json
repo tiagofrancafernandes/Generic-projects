@@ -1,0 +1,9 @@
+{
+  "extensionName": {"message": "Your Page on Sidebar"},
+  "extensionDescription": {"message": "Open pages in the Firefox sidebar with favorites, history and settings."},
+  "go": {"message": "Go"},
+  "favorites": {"message": "Favorites"},
+  "history": {"message": "History"},
+  "searchHistory": {"message": "Search history"},
+  "settings": {"message": "Settings"}
+}
