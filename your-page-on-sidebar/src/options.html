@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Options - Your Page on Sidebar</title>
+    <link rel="stylesheet" href="options.css">
+</head>
+<body>
+    <main>
+        <h1>Your Page on Sidebar - Settings</h1>
+
+        <section>
+            <h2>Home Page</h2>
+            <label><input id="home-blank" name="home-mode" type="radio" value="blank"> Blank page</label>
+            <label><input id="home-url" name="home-mode" type="radio" value="url"> Specific URL</label>
+            <input id="home-url-input" type="text" placeholder="https://example.com">
+            <label for="home-favorite-select">Or choose a favorite as home:</label>
+            <select id="home-favorite-select"></select>
+        </section>
+
+        <section>
+            <h2>Favorites</h2>
+            <input id="favorite-title" type="text" placeholder="Title">
+            <input id="favorite-url" type="text" placeholder="https://example.com">
+            <input id="favorite-folder" type="text" placeholder="Folder (e.g. Work)">
+            <button id="add-favorite" type="button">Add favorite</button>
+            <ul id="favorites-list"></ul>
+        </section>
+
+        <section>
+            <h2>History</h2>
+            <label for="max-history-items">Max history items (10-1000):</label>
+            <input id="max-history-items" type="number" min="10" max="1000" value="100">
+            <button id="clear-history" type="button">Clear history</button>
+            <ul id="history-list"></ul>
+        </section>
+
+        <section>
+            <h2>Data</h2>
+            <label><input id="enable-sync" type="checkbox"> Enable Firefox Sync storage</label>
+            <button id="export-settings" type="button">Export settings</button>
+            <input id="import-settings-file" type="file" accept="application/json">
+        </section>
+
+        <button id="save-settings" type="button">Save settings</button>
+        <p id="status-text"></p>
+    </main>
+
+    <script src="options.js"></script>
+</body>
+</html>
