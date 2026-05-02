@@ -31,3 +31,15 @@ tmp/
 *.tar
 *.gz
 *.db
+*no*commit*
+*No*Commit*
+*NO*COMMIT*
+*.bak
+*.bkp.*
+*.bkp
+*.log
+*.swp
+*.out
+*.zip
+*.del
+_ide_helper*
